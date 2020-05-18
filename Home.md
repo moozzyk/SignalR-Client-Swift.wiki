@@ -1,1 +1,1 @@
-Frequently Asked Questions
+[Frequently Asked Questions](https://github.com/moozzyk/SignalR-Client-Swift/wiki/Frequently-Asked-Questions)
