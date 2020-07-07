@@ -5,9 +5,13 @@ If you need to create hub proxies then it means that you are using the previous 
 Detailed user's guides can be found here:
  - [Swift Client for the ASP.Net Core Version of SignalR – Part 1: Getting Started](https://blog.3d-logic.com/2019/07/28/swift-client-for-the-asp-net-core-version-of-signalr-part-1-getting-started/)
  - [Swift Client for the ASP.Net Core Version of SignalR – Part 1: Beyond the Basics](https://blog.3d-logic.com/2019/08/01/swift-client-for-the-asp-net-core-version-of-signalr-part-2-beyond-the-basics/)
+ - [Automatic Reconnection in the Swift SignalR Client](https://blog.3d-logic.com/2020/06/28/automatic-reconnection-in-the-swift-signalr-client/)
 
 ## The connection is being closed immediately after opening
 Make sure that you keep a reference to the `HubConnection` instance you created. If you don't the instance will be destroyed when it goes out of scope which closes the connection.
+
+## Does the client support automatic reconnection?
+As of version 0.7.0 the client does support automatic reconnection. You can find all the details in the [Automatic Reconnection in the Swift SignalR Client](https://blog.3d-logic.com/2020/06/28/automatic-reconnection-in-the-swift-signalr-client/).
 
 ## How to receive JSON?
 Ideally you should create an object that correspond to your JSON structure and the client will create an instance of this object based on the data received from the server. Alternatively, you can send JSON string from the server and receive it as a string on the client and handle deserialization yourself. 
