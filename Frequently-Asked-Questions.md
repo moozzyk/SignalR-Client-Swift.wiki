@@ -13,7 +13,7 @@ Make sure that you keep a reference to the `HubConnection` instance you created.
 ## Does the client support automatic reconnection?
 As of version 0.7.0 the client does support automatic reconnection. You can find all the details in the [Automatic Reconnection in the Swift SignalR Client](https://blog.3d-logic.com/2020/06/28/automatic-reconnection-in-the-swift-signalr-client/).
 
-## How to receive data in background?
+## How to receive data when the application is in the background?
 iOS does not allow to keep connections open when the application is in the background. If you leave a connection open the OS will kill it. As a result it is not possible to keep an active SignalR connection when the application is in the background. You need stop the connection when the application is backgrounded and re-open when it is brought to the foreground. More details [here](https://github.com/moozzyk/SignalR-Client-Swift/issues/58#issuecomment-508168902).
 
 ## How to receive JSON?
